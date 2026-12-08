@@ -1,6 +1,6 @@
 SOME IMPORTANT GIT COMMANDS
 
-1. git ini   # to initialize git
+1. git init   # to initialize git
 
 2. git status  # to check the status of files 
 
