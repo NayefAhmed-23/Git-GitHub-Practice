@@ -1,0 +1,29 @@
+SOME IMPORTANT GIT COMMANDS
+
+1. git ini   # to initialize git
+
+2. git status  # to check the status of files 
+
+3. git add   # adds the files to the staging area
+    git add .  # adds all the files which are present
+
+4. git commit   #used to commit the files 
+    git commit -m "message"  # is used to add a message in the commit area 
+
+5. git config  --global user.name   _____  # to add username of github
+
+6. git config  --global user.email  _____  # to add email id of github
+
+7. git config  --global --list  # to check username and email is added or not
+
+8. git clone [url]  # retrieve an entire repository from a hosted location via URL
+
+9. git log  # used to display commit history
+    gil log --oneline # to display in oneline
+
+10. git branch -M <name> # to change the branch name
+
+11. git remote add origin [url]  # to add url of a repository
+
+12. git push -u origin main   # to push file to origin main (github)
+
